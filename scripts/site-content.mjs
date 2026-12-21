@@ -78,10 +78,9 @@ export const content = {
       ],
       howTitle: 'Nasıl çalışıyoruz',
       how: [
-        ['Önce gizlilik', 'Uygulamalarımızın çoğu internetsiz çalışır ve verileri cihazda tutar. Gerekmeyen veriyi toplamayız.'],
-        ['Yayından önce bağımsız onay', 'Her mağaza sürümünden önce gizlilik politikası ve belgeleri, yazarından farklı bir ekip üyesi inceler.'],
-        ['Çok dilli ürünler', 'Sitemiz Türkçe, İngilizce ve Almanca. TiltMatch, sağdan sola yazılan diller dahil 11 dilde çalışır.'],
-        ['Kod incelemesi ve test', 'Değişiklikler pull request ile incelenir, analiz ve testler geçmeden yayına alınmaz.'],
+        ['Önce oyuncuyu düşünüyoruz', 'TiltMatch’i tasarlarken bir soruyla başladık. Oyuncu, hamlesini bitirince saate uzanmadan sırayı nasıl devredebilir?'],
+        ['Fikri masada deniyoruz', 'Telefonu eğmek yeterli olsun istedik. Peki ya biri masaya çarparsa? Kısa bir sarsıntıyı ayırt etmek için eğimin açısını ve süresini birlikte ölçtük.'],
+        ['Kontrolü oyuncuya bırakıyoruz', 'Bugün TiltMatch’te telefonu yaklaşık 8° eğip 70 milisaniye tutmak yeterli. Dilerseniz ekrana dokunarak da sırayı devredebilirsiniz.'],
       ],
     },
     services: {
@@ -204,10 +203,9 @@ export const content = {
       ],
       howTitle: 'How we work',
       how: [
-        ['Privacy first', 'Most of our apps work offline and keep data on the device. We don’t collect data we don’t need.'],
-        ['Independent review before release', 'Before every store release, a team member other than the author reviews the privacy policy and documents.'],
-        ['Built for many languages', 'Our site is in Turkish, English, and German. TiltMatch runs in 11 languages, including right-to-left scripts.'],
-        ['Code review and tests', 'Changes go through pull requests and don’t ship until analysis and tests pass.'],
+        ['We start with the player', 'How can players end a turn without reaching for the clock? For TiltMatch, we explored the motion sensor already in their phone.'],
+        ['We try the idea out', 'Tilting the phone could pass the turn, but a bump against the table might do it too. We measured both the angle and how long the tilt lasted.'],
+        ['We give players a choice', 'TiltMatch switches turns when the phone stays tilted by about 8° for 70 milliseconds. Players who prefer tapping the clock can still do that.'],
       ],
     },
     services: {
@@ -330,10 +328,9 @@ export const content = {
       ],
       howTitle: 'So arbeiten wir',
       how: [
-        ['Datenschutz zuerst', 'Die meisten unserer Apps funktionieren offline und speichern Daten auf dem Gerät. Was wir nicht brauchen, erheben wir nicht.'],
-        ['Unabhängige Prüfung vor dem Release', 'Vor jedem Store-Release prüft ein anderes Teammitglied als der Autor die Datenschutzerklärung und die Dokumente.'],
-        ['Mehrsprachig', 'Unsere Website gibt es auf Türkisch, Englisch und Deutsch. TiltMatch läuft in 11 Sprachen, auch in Schriften von rechts nach links.'],
-        ['Code-Review und Tests', 'Änderungen laufen über Pull Requests und werden erst veröffentlicht, wenn Analyse und Tests bestanden sind.'],
+        ['Wir beginnen beim Spielerlebnis', 'Wie kann man den Zug abgeben, ohne nach der Uhr zu greifen? Für TiltMatch haben wir uns den Bewegungssensor im Smartphone angesehen.'],
+        ['Wir probieren die Idee aus', 'Eine Neigung sollte den Zug wechseln. Doch auch ein Stoß gegen den Tisch könnte den Wechsel auslösen. Deshalb haben wir Winkel und Dauer der Neigung gemessen.'],
+        ['Wir lassen den Spielern die Wahl', 'TiltMatch wechselt den Zug, wenn das Smartphone 70 Millisekunden lang um etwa 8° geneigt bleibt. Wer lieber auf die Uhr tippt, kann das weiterhin tun.'],
       ],
     },
     services: {
