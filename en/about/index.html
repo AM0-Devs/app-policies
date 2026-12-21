@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://am0-devs-site.web.app/en/about/">
   <meta property="og:image" content="https://am0-devs-site.web.app/brand/og.png">
   <link rel="icon" href="../../brand/am0-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../brand.css?v=6c41715658">
+  <link rel="stylesheet" href="../../brand.css?v=6c41715658"><link rel="stylesheet" href="../../brand/languages/grid.css">
   <link rel="alternate" hreflang="tr" href="https://am0-devs-site.web.app/hakkimizda/">
   <link rel="alternate" hreflang="en" href="https://am0-devs-site.web.app/en/about/">
   <link rel="alternate" hreflang="de" href="https://am0-devs-site.web.app/de/ueber-uns/">
@@ -59,10 +59,45 @@
         <p class="about-detail">We build products that start from a real need for schools, businesses, and players. TiltMatch and OkulNet are live on Google Play, and we’re working on Last Hope, Blok Bulmaca, Sprout, ResVasyon, and our own game engine, AM0 Engine.</p>
         <section aria-labelledby="about-what"><h2 id="about-what">What we do</h2>
           <dl><div><dt>Mobile apps</dt><dd>Android and iOS apps built with Flutter for schools, reservations, habits, and game clocks.</dd></div><div><dt>Games</dt><dd>Blok Bulmaca for short breaks, built with Godot 4, and the base defense game Last Hope in Unreal Engine 5.</dd></div><div><dt>Game engine</dt><dd>AM0 Engine, written in C++20 for our upcoming 2D and 2.5D games.</dd></div></dl></section>
-        <section aria-labelledby="about-tech"><h2 id="about-tech">Our development tools and product features</h2>
-          <dl><div><dt>AI assistants</dt><dd>We use OpenAI Codex and Claude Code to write code, investigate bugs and design test cases. Our team reviews the changes.</dd></div><div><dt>Programming languages</dt><dd>We write our mobile apps in Dart with Flutter. We use GDScript with Godot for Blok Bulmaca and C++20 with SDL3 for AM0 Engine. JavaScript generates the pages on this site.</dd></div><div><dt>Features in our apps</dt><dd>In TiltMatch, a slight tilt of the phone passes the turn to the other player. In OkulNet, teachers can take attendance and parents can request meetings with teachers.</dd></div></dl></section>
-        <section aria-labelledby="about-how"><h2 id="about-how">How we work</h2>
-          <dl><div><dt>We start with the player</dt><dd>How can players end a turn without reaching for the clock? For TiltMatch, we explored the motion sensor already in their phone.</dd></div><div><dt>We try the idea out</dt><dd>Tilting the phone could pass the turn, but a bump against the table might do it too. We measured both the angle and how long the tilt lasted.</dd></div><div><dt>We give players a choice</dt><dd>TiltMatch switches turns when the phone stays tilted by about 8° for 70 milliseconds. Players who prefer tapping the clock can still do that.</dd></div></dl></section>
+    <section class="ab-languages" aria-labelledby="ab-languages">
+      <h2 id="ab-languages" class="ab-title">Languages we use</h2>
+      <ul class="ab-grid">
+        <li class="lang-dart">
+          <div class="ab-symbol"><img src="../../brand/languages/dart.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>Dart</h3>
+          <p>We build mobile screens for TiltMatch and OkulNet with Flutter.</p>
+        </li>
+        <li class="lang-cplusplus">
+          <div class="ab-symbol"><img src="../../brand/languages/cplusplus.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>C++20</h3>
+          <p>We write graphics and gameplay systems for AM0 Engine with SDL3.</p>
+        </li>
+        <li class="lang-godot">
+          <div class="ab-symbol"><img src="../../brand/languages/godot.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>GDScript</h3>
+          <p>We use Godot to handle piece placement and scoring in Blok Bulmaca.</p>
+        </li>
+        <li class="lang-javascript">
+          <div class="ab-symbol"><img src="../../brand/languages/javascript.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>JavaScript</h3>
+          <p>We power interactive demos and game previews on this site.</p>
+        </li>
+        <li class="lang-html5">
+          <div class="ab-symbol"><img src="../../brand/languages/html5.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>HTML</h3>
+          <p>We structure the headings, images and links on our project pages.</p>
+        </li>
+        <li class="lang-css3">
+          <div class="ab-symbol"><img src="../../brand/languages/css3.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>CSS</h3>
+          <p>We design mobile layouts, light and dark themes and animations.</p>
+        </li>
+      </ul>
+    </section>
+
+        <section aria-labelledby="about-tech"><h2 id="about-tech">AI and app features</h2>
+          <dl><div><dt>AI assistants</dt><dd>We use OpenAI Codex and Claude Code to write code, investigate bugs and design test cases. Our team reviews the changes.</dd></div><div><dt>Features in our apps</dt><dd>In TiltMatch, a slight tilt of the phone passes the turn to the other player. In OkulNet, teachers can take attendance and parents can request meetings with teachers.</dd></div></dl></section>
+
       </div>
   </main>
   <footer class="site-footer">
