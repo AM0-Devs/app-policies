@@ -125,6 +125,8 @@ function sectionContent(key, copy, root, language) {
         <p class="about-detail">${page.detail}</p>
         <section aria-labelledby="about-what"><h2 id="about-what">${page.whatTitle}</h2>
           <dl>${list(page.what, ([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`)}</dl></section>
+        <section aria-labelledby="about-tech"><h2 id="about-tech">${page.techTitle}</h2>
+          <dl>${list(page.tech, ([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`)}</dl></section>
         <section aria-labelledby="about-how"><h2 id="about-how">${page.howTitle}</h2>
           <dl>${list(page.how, ([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`)}</dl></section>
       </div>`;

@@ -70,6 +70,12 @@ export const content = {
         ['Oyunlar', 'Godot 4 ile kısa molalar için Blok Bulmaca, Unreal Engine 5 ile üs savunma oyunu Last Hope.'],
         ['Oyun motoru', 'Gelecek 2D ve 2.5D oyunlarımız için C++20 ile yazdığımız AM0 Engine.'],
       ],
+      techTitle: 'Geliştirme araçlarımız ve ürün özellikleri',
+      tech: [
+        ['Yapay zekâ desteği', 'Kod yazarken, hataların nedenini araştırırken ve test senaryoları hazırlarken OpenAI Codex ve Claude Code’dan destek alıyoruz. Değişiklikleri ekip olarak inceliyoruz.'],
+        ['Programlama dilleri', 'Mobil uygulamalarımızı Flutter ile Dart dilinde yazıyoruz. Blok Bulmaca’da Godot ve GDScript, AM0 Engine’de C++20 ve SDL3 kullanıyoruz. Bu sitenin sayfalarını JavaScript ile oluşturuyoruz.'],
+        ['Uygulamalardan örnekler', 'TiltMatch’te telefonu hafifçe eğerek sırayı diğer oyuncuya geçirebilirsiniz. OkulNet’te öğretmenler yoklama alabilir, veliler öğretmenlerle görüşmek için randevu talep edebilir.'],
+      ],
       howTitle: 'Nasıl çalışıyoruz',
       how: [
         ['Önce gizlilik', 'Uygulamalarımızın çoğu internetsiz çalışır ve verileri cihazda tutar. Gerekmeyen veriyi toplamayız.'],
@@ -190,6 +196,12 @@ export const content = {
         ['Games', 'Blok Bulmaca for short breaks, built with Godot 4, and the base defense game Last Hope in Unreal Engine 5.'],
         ['Game engine', 'AM0 Engine, written in C++20 for our upcoming 2D and 2.5D games.'],
       ],
+      techTitle: 'Our development tools and product features',
+      tech: [
+        ['AI assistants', 'We use OpenAI Codex and Claude Code to write code, investigate bugs and design test cases. Our team reviews the changes.'],
+        ['Programming languages', 'We write our mobile apps in Dart with Flutter. We use GDScript with Godot for Blok Bulmaca and C++20 with SDL3 for AM0 Engine. JavaScript generates the pages on this site.'],
+        ['Features in our apps', 'In TiltMatch, a slight tilt of the phone passes the turn to the other player. In OkulNet, teachers can take attendance and parents can request meetings with teachers.'],
+      ],
       howTitle: 'How we work',
       how: [
         ['Privacy first', 'Most of our apps work offline and keep data on the device. We don’t collect data we don’t need.'],
@@ -309,6 +321,12 @@ export const content = {
         ['Mobile Apps', 'Apps für Android und iOS mit Flutter, etwa für Schulen, Reservierungen, Gewohnheiten und als Spieluhr.'],
         ['Spiele', 'Blok Bulmaca für kurze Pausen mit Godot 4 und das Basisverteidigungsspiel Last Hope mit Unreal Engine 5.'],
         ['Spiel-Engine', 'AM0 Engine, geschrieben in C++20 für unsere kommenden 2D- und 2.5D-Spiele.'],
+      ],
+      techTitle: 'Unsere Werkzeuge und App-Funktionen',
+      tech: [
+        ['KI-Assistenten', 'OpenAI Codex und Claude Code helfen uns beim Programmieren, bei der Fehlersuche und beim Entwerfen von Testfällen. Unser Team prüft die Änderungen.'],
+        ['Programmiersprachen', 'Unsere mobilen Apps schreiben wir in Dart mit Flutter. Für Blok Bulmaca nutzen wir GDScript mit Godot, für die AM0 Engine C++20 mit SDL3. Die Seiten dieser Website erzeugen wir mit JavaScript.'],
+        ['Beispiele aus unseren Apps', 'Bei TiltMatch genügt eine leichte Neigung des Handys, um den Zug an die andere Person abzugeben. In OkulNet können Lehrkräfte die Anwesenheit erfassen und Eltern Gesprächstermine anfragen.'],
       ],
       howTitle: 'So arbeiten wir',
       how: [
