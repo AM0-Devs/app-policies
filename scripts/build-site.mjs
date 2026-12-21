@@ -125,10 +125,20 @@ function sectionContent(key, copy, root, language) {
         <p class="about-detail">${page.detail}</p>
         <section aria-labelledby="about-what"><h2 id="about-what">${page.whatTitle}</h2>
           <dl>${list(page.what, ([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`)}</dl></section>
+    <section class="ab-languages" aria-labelledby="ab-languages">
+      <h2 id="ab-languages" class="ab-title">${page.codeTitle}</h2>
+      <ul class="ab-grid">${list(page.languages, ([logo, name, text]) => `
+        <li class="lang-${logo}">
+          <div class="ab-symbol"><img src="${root}brand/languages/${logo}.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>${name}</h3>
+          <p>${text}</p>
+        </li>`)}
+      </ul>
+    </section>
+
         <section aria-labelledby="about-tech"><h2 id="about-tech">${page.techTitle}</h2>
           <dl>${list(page.tech, ([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`)}</dl></section>
-        <section aria-labelledby="about-how"><h2 id="about-how">${page.howTitle}</h2>
-          <dl>${list(page.how, ([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`)}</dl></section>
+
       </div>`;
     case 'services':
       return `<div class="wrap"><ul class="service-grid">${list(page.items, ([title, text, examples]) => `
@@ -349,7 +359,7 @@ function render(language, page) {
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${siteUrl}brand/og.png">
   <link rel="icon" href="${root}brand/am0-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="${root}brand.css?v=${stylesheetVersion}">${page.section === 'contact' ? `
+  <link rel="stylesheet" href="${root}brand.css?v=${stylesheetVersion}">${page.section === 'about' ? `<link rel="stylesheet" href="${root}brand/languages/grid.css">` : ''}${page.section === 'contact' ? `
   <script defer src="${root}brand/contact.js?v=${contactVersion}"></script>` : ''}
   ${alternates}
 </head>

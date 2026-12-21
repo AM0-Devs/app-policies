@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://am0-devs-site.web.app/de/ueber-uns/">
   <meta property="og:image" content="https://am0-devs-site.web.app/brand/og.png">
   <link rel="icon" href="../../brand/am0-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../brand.css?v=6c41715658">
+  <link rel="stylesheet" href="../../brand.css?v=6c41715658"><link rel="stylesheet" href="../../brand/languages/grid.css">
   <link rel="alternate" hreflang="tr" href="https://am0-devs-site.web.app/hakkimizda/">
   <link rel="alternate" hreflang="en" href="https://am0-devs-site.web.app/en/about/">
   <link rel="alternate" hreflang="de" href="https://am0-devs-site.web.app/de/ueber-uns/">
@@ -57,12 +57,47 @@
     <header class="page-title"><div class="wrap"><h1>Wir entwickeln Software gemeinsam.</h1><p class="lead">AM0 Devs ist ein fünfköpfiges Team, das mobile Apps und Spiele entwickelt.</p></div></header>
     <div class="wrap prose-columns">
         <p class="about-detail">Unsere Produkte entstehen aus einem echten Bedarf von Schulen, Betrieben und Spielenden. TiltMatch und OkulNet sind bei Google Play erhältlich, an Last Hope, Blok Bulmaca, Sprout, ResVasyon und unserer eigenen Spiel-Engine AM0 Engine arbeiten wir gerade.</p>
-        <section aria-labelledby="about-what"><h2 id="about-what">Was wir machen</h2>
+        <section aria-labelledby="about-what"><h2 id="about-what">Was wir entwickeln</h2>
           <dl><div><dt>Mobile Apps</dt><dd>Apps für Android und iOS mit Flutter, etwa für Schulen, Reservierungen, Gewohnheiten und als Spieluhr.</dd></div><div><dt>Spiele</dt><dd>Blok Bulmaca für kurze Pausen mit Godot 4 und das Basisverteidigungsspiel Last Hope mit Unreal Engine 5.</dd></div><div><dt>Spiel-Engine</dt><dd>AM0 Engine, geschrieben in C++20 für unsere kommenden 2D- und 2.5D-Spiele.</dd></div></dl></section>
-        <section aria-labelledby="about-tech"><h2 id="about-tech">Unsere Werkzeuge und App-Funktionen</h2>
-          <dl><div><dt>KI-Assistenten</dt><dd>OpenAI Codex und Claude Code helfen uns beim Programmieren, bei der Fehlersuche und beim Entwerfen von Testfällen. Unser Team prüft die Änderungen.</dd></div><div><dt>Programmiersprachen</dt><dd>Unsere mobilen Apps schreiben wir in Dart mit Flutter. Für Blok Bulmaca nutzen wir GDScript mit Godot, für die AM0 Engine C++20 mit SDL3. Die Seiten dieser Website erzeugen wir mit JavaScript.</dd></div><div><dt>Beispiele aus unseren Apps</dt><dd>Bei TiltMatch genügt eine leichte Neigung des Handys, um den Zug an die andere Person abzugeben. In OkulNet können Lehrkräfte die Anwesenheit erfassen und Eltern Gesprächstermine anfragen.</dd></div></dl></section>
-        <section aria-labelledby="about-how"><h2 id="about-how">So arbeiten wir</h2>
-          <dl><div><dt>Wir beginnen beim Spielerlebnis</dt><dd>Wie kann man den Zug abgeben, ohne nach der Uhr zu greifen? Für TiltMatch haben wir uns den Bewegungssensor im Smartphone angesehen.</dd></div><div><dt>Wir probieren die Idee aus</dt><dd>Eine Neigung sollte den Zug wechseln. Doch auch ein Stoß gegen den Tisch könnte den Wechsel auslösen. Deshalb haben wir Winkel und Dauer der Neigung gemessen.</dd></div><div><dt>Wir lassen den Spielern die Wahl</dt><dd>TiltMatch wechselt den Zug, wenn das Smartphone 70 Millisekunden lang um etwa 8° geneigt bleibt. Wer lieber auf die Uhr tippt, kann das weiterhin tun.</dd></div></dl></section>
+    <section class="ab-languages" aria-labelledby="ab-languages">
+      <h2 id="ab-languages" class="ab-title">Unsere Sprachen</h2>
+      <ul class="ab-grid">
+        <li class="lang-dart">
+          <div class="ab-symbol"><img src="../../brand/languages/dart.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>Dart</h3>
+          <p>Mit Flutter entwickeln wir die mobilen Ansichten von TiltMatch und OkulNet.</p>
+        </li>
+        <li class="lang-cplusplus">
+          <div class="ab-symbol"><img src="../../brand/languages/cplusplus.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>C++20</h3>
+          <p>Mit SDL3 entwickeln wir die Grafik- und Spielsysteme der AM0 Engine.</p>
+        </li>
+        <li class="lang-godot">
+          <div class="ab-symbol"><img src="../../brand/languages/godot.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>GDScript</h3>
+          <p>In Godot programmieren wir für Blok Bulmaca das Platzieren der Steine und die Punktevergabe.</p>
+        </li>
+        <li class="lang-javascript">
+          <div class="ab-symbol"><img src="../../brand/languages/javascript.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>JavaScript</h3>
+          <p>Wir programmieren die interaktiven Demos und Spielvorschauen dieser Website.</p>
+        </li>
+        <li class="lang-html5">
+          <div class="ab-symbol"><img src="../../brand/languages/html5.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>HTML</h3>
+          <p>Wir strukturieren Überschriften, Bilder und Links auf unseren Projektseiten.</p>
+        </li>
+        <li class="lang-css3">
+          <div class="ab-symbol"><img src="../../brand/languages/css3.svg" alt="" loading="lazy" width="88" height="88"></div>
+          <h3>CSS</h3>
+          <p>Wir gestalten mobile Layouts, helle und dunkle Designs und Animationen.</p>
+        </li>
+      </ul>
+    </section>
+
+        <section aria-labelledby="about-tech"><h2 id="about-tech">KI und App-Funktionen</h2>
+          <dl><div><dt>KI-Assistenten</dt><dd>OpenAI Codex und Claude Code helfen uns beim Programmieren, bei der Fehlersuche und beim Entwerfen von Testfällen. Unser Team prüft die Änderungen.</dd></div><div><dt>Beispiele aus unseren Apps</dt><dd>Bei TiltMatch genügt eine leichte Neigung des Handys, um den Zug an die andere Person abzugeben. In OkulNet können Lehrkräfte die Anwesenheit erfassen und Eltern Gesprächstermine anfragen.</dd></div></dl></section>
+
       </div>
   </main>
   <footer class="site-footer">
