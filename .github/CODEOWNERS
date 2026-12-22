@@ -1,9 +1,3 @@
-# AM0 Devs administrators who can review changes to application policies.
-/okulnet/ @Ahmet-Asan @egehankara @MehmetAkifUgur @Omerkyy @Youzwf
-/resvasyon/ @Ahmet-Asan @egehankara @MehmetAkifUgur @Omerkyy @Youzwf
-/sprout/ @Ahmet-Asan @egehankara @MehmetAkifUgur @Omerkyy @Youzwf
-/tiltmatch-premium/ @Ahmet-Asan @egehankara @MehmetAkifUgur @Omerkyy @Youzwf
-/tiltmatch-tournament/ @Ahmet-Asan @egehankara @MehmetAkifUgur @Omerkyy @Youzwf
-/scripts/policy-* @Ahmet-Asan @egehankara @MehmetAkifUgur @Omerkyy @Youzwf
-/.github/CODEOWNERS @Ahmet-Asan @egehankara @MehmetAkifUgur @Omerkyy @Youzwf
-/.github/workflows/policy-*.yml @Ahmet-Asan @egehankara @MehmetAkifUgur @Omerkyy @Youzwf
+# Bilerek boş: buraya yazılan herkese her PR'da otomatik inceleme isteği ve e-posta gider.
+# İnceleme gerekiyorsa PR'da tek bir kişiyi seçin. Politika onayı verebilenlerin listesi
+# policy-approval.mjs içindeki "reviewers" kümesindedir.
