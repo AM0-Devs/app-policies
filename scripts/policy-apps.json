@@ -29,5 +29,9 @@
     "tiltmatch-tournament/purchase-terms-v1.0.html",
     "tiltmatch-tournament/refund-policy.html",
     "tiltmatch-tournament/satin-alma-kosullari-v1.0.html"
+  ],
+  "block-splash": [
+    "block-splash/gizlilik.html",
+    "block-splash/privacy-policy.html"
   ]
 }
