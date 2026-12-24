@@ -2,7 +2,7 @@
 
 Bu depo, mağaza kayıtlarında ve uygulamalarda bağlantısı bulunan politika belgelerini `am0-devs.github.io/app-policies/` adresinde yayımlar. Bu adresler değişmez.
 
-AM0 Devs sitesi [am0-devs-site.web.app](https://am0-devs-site.web.app/) adresindedir ve [am0-devs-site](https://github.com/AM0-Devs/am0-devs-site) deposunda düzenlenir. Buradaki eski site sayfaları (`index.html`, `belgeler/`, `de/`, `en/`, `ekip/`, `hakkimizda/`, `hizmetler/`, `iletisim/`, `oyunlar/`, `projeler/`) yalnız yeni adrese yönlendirir.
+AM0 Devs sitesi [am0devs.com](https://am0devs.com/) adresindedir ve [am0-devs-site](https://github.com/AM0-Devs/am0-devs-site) deposunda düzenlenir. Buradaki eski site sayfaları (`index.html`, `belgeler/`, `de/`, `en/`, `ekip/`, `hakkimizda/`, `hizmetler/`, `iletisim/`, `oyunlar/`, `projeler/`) yalnız yeni adrese yönlendirir.
 
 ## Politika belgeleri
 
